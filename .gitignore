@@ -41,3 +41,10 @@ example
 # generated native folders
 /ios
 /android
+.vscode
+.git
+.expo
+.calude
+
+android/gradle.properties
+android/app/my-upload-key.keystore
